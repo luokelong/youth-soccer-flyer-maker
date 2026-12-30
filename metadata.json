@@ -1,0 +1,8 @@
+{
+  "name": "Youth Soccer Flyer Maker",
+  "description": "Customize event copy, dates, venue, tear-offs & themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
